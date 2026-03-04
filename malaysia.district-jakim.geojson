@@ -13972,7 +13972,7 @@
         "name": "Bukit Mabong",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK03"
+        "jakim_code": "SWK04"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -21904,7 +21904,7 @@
         "name": "Hilir Perak",
         "code_state": 8,
         "state": "PRK",
-        "jakim_code": "PRK02"
+        "jakim_code": "PRK05"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -22044,7 +22044,7 @@
         "name": "Kerian",
         "code_state": 8,
         "state": "PRK",
-        "jakim_code": "PRK01"
+        "jakim_code": "PRK06"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -27926,7 +27926,7 @@
         "name": "Kinta",
         "code_state": 8,
         "state": "PRK",
-        "jakim_code": "PRK01"
+        "jakim_code": "PRK02"
       },
       "geometry": {
         "type": "MultiPolygon",
