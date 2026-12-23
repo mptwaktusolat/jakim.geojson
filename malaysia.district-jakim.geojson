@@ -8,7 +8,7 @@
         "name": "Kuala Selangor",
         "code_state": 10,
         "state": "SGR",
-        "jakim_code": "SGR02"
+        "jakim_code": "SGR07"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -19528,7 +19528,7 @@
         "name": "Sepang",
         "code_state": 10,
         "state": "SGR",
-        "jakim_code": "SGR01"
+        "jakim_code": "SGR05"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -19669,7 +19669,7 @@
         "name": "Klang",
         "code_state": 10,
         "state": "SGR",
-        "jakim_code": "SGR03"
+        "jakim_code": "SGR08"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -26510,7 +26510,7 @@
         "name": "Gombak",
         "code_state": 10,
         "state": "SGR",
-        "jakim_code": "SGR01"
+        "jakim_code": "SGR02"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -27502,7 +27502,7 @@
         "name": "Hulu Langat",
         "code_state": 10,
         "state": "SGR",
-        "jakim_code": "SGR01"
+        "jakim_code": "SGR04"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -28178,7 +28178,7 @@
         "name": "Sabak Bernam",
         "code_state": 10,
         "state": "SGR",
-        "jakim_code": "SGR02"
+        "jakim_code": "SGR06"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -29014,7 +29014,7 @@
         "name": "Petaling",
         "code_state": 10,
         "state": "SGR",
-        "jakim_code": "SGR01"
+        "jakim_code": "SGR03"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -30315,7 +30315,7 @@
         "name": "Kuala Langat",
         "code_state": 10,
         "state": "SGR",
-        "jakim_code": "SGR03"
+        "jakim_code": "SGR09"
       },
       "geometry": {
         "type": "MultiPolygon",
