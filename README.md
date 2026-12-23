@@ -32,7 +32,7 @@ A copy of the file was created named [malaysia.district-jakim.geojson](./malaysi
     "name": "Kuala Selangor",
     "code_state": 10,
     "state": "SGR",
-    "jakim_code": "SGR02"
+    "jakim_code": "SGR07"
 },
 ```
 
