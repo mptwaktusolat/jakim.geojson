@@ -3466,7 +3466,7 @@
         "name": "Lundu",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK08"
+        "jakim_code": "SWK12"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -3802,7 +3802,7 @@
         "name": "Bau",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK08"
+        "jakim_code": "SWK12"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -4175,7 +4175,7 @@
         "name": "Kuching",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK08"
+        "jakim_code": "SWK12"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -4798,7 +4798,7 @@
         "name": "Samarahan",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK07"
+        "jakim_code": "SWK11"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -4896,7 +4896,7 @@
         "name": "Serian",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK07"
+        "jakim_code": "SWK11"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -5162,7 +5162,7 @@
         "name": "Lubok Antu",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK06"
+        "jakim_code": "SWK10"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -5403,7 +5403,7 @@
         "name": "Simunjan",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK07"
+        "jakim_code": "SWK11"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -5582,7 +5582,7 @@
         "name": "Sri Aman",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK06"
+        "jakim_code": "SWK10"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -5762,7 +5762,7 @@
         "name": "Sarikei",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK05"
+        "jakim_code": "SWK09"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -5931,7 +5931,7 @@
         "name": "Dalat",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK04"
+        "jakim_code": "SWK08"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -6008,7 +6008,7 @@
         "name": "Betong",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK06"
+        "jakim_code": "SWK10"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -6155,7 +6155,7 @@
         "name": "Daro",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK05"
+        "jakim_code": "SWK09"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -6249,7 +6249,7 @@
         "name": "Saratok",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK06"
+        "jakim_code": "SWK10"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -6345,7 +6345,7 @@
         "name": "Maradong",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK05"
+        "jakim_code": "SWK09"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -6482,7 +6482,7 @@
         "name": "Julau",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK05"
+        "jakim_code": "SWK09"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -6730,7 +6730,7 @@
         "name": "Mukah",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK04"
+        "jakim_code": "SWK08"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -6849,7 +6849,7 @@
         "name": "Sibu",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK04"
+        "jakim_code": "SWK08"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -7030,7 +7030,7 @@
         "name": "Kapit",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK04"
+        "jakim_code": "SWK07"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -7300,7 +7300,7 @@
         "name": "Bintulu",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK03"
+        "jakim_code": "SWK06"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -7582,7 +7582,7 @@
         "name": "Kanowit",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK04"
+        "jakim_code": "SWK08"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -7855,7 +7855,7 @@
         "name": "Tanjung Manis",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK05"
+        "jakim_code": "SWK09"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -7957,7 +7957,7 @@
         "name": "Sebauh",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK03"
+        "jakim_code": "SWK06"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -8420,7 +8420,7 @@
         "name": "Song",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK04"
+        "jakim_code": "SWK07"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -8809,7 +8809,7 @@
         "name": "Asajaya",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK07"
+        "jakim_code": "SWK11"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -8879,7 +8879,7 @@
         "name": "Pakan",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK05"
+        "jakim_code": "SWK09"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -9090,7 +9090,7 @@
         "name": "Lawas",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK01"
+        "jakim_code": "SWK03"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -9467,7 +9467,7 @@
         "name": "Tatau",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK03"
+        "jakim_code": "SWK06"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -10029,7 +10029,7 @@
         "name": "Selangau",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK04"
+        "jakim_code": "SWK08"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -10379,7 +10379,7 @@
         "name": "Matu",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK05"
+        "jakim_code": "SWK09"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -10463,7 +10463,7 @@
         "name": "Marudi",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK02"
+        "jakim_code": "SWK05"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -10830,7 +10830,7 @@
         "name": "Tebedu",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK07"
+        "jakim_code": "SWK11"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -10940,7 +10940,7 @@
         "name": "Kabong",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK06"
+        "jakim_code": "SWK10"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -11027,7 +11027,7 @@
         "name": "Limbang",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK01"
+        "jakim_code": "SWK03"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -11518,7 +11518,7 @@
         "name": "Pusa",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK06"
+        "jakim_code": "SWK10"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -11603,7 +11603,7 @@
         "name": "Miri",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK02"
+        "jakim_code": "SWK05"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -11993,7 +11993,7 @@
         "name": "Belaga",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK03"
+        "jakim_code": "SWK04"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -12531,7 +12531,7 @@
         "name": "Telang Usan",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK02"
+        "jakim_code": "SWK05"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -13050,7 +13050,7 @@
         "name": "Subis",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK02"
+        "jakim_code": "SWK05"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -13319,7 +13319,7 @@
         "name": "Beluru",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK02"
+        "jakim_code": "SWK05"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -13972,7 +13972,7 @@
         "name": "Bukit Mabong",
         "code_state": 13,
         "state": "SWK",
-        "jakim_code": "SWK04"
+        "jakim_code": "SWK07"
       },
       "geometry": {
         "type": "MultiPolygon",
