@@ -76,3 +76,9 @@ Some districts in the geojson file don't have corresponding matches in the JAKIM
 - `Tawau` (Sabah). From the JAKIM list, it is split into two zones, `Bahagian Tawau (Timur)` & `Bahagian Tawau (Barat)`. However, no splitting was made since areas in `Bahagian Tawau (Timur)` are already covered by other districts (e.g., `Kalabakan`). Hence, `Tawau` is considered as `Bahagian Tawau (Barat)`, since it also contains `Bandar Tawau` inside.
 - `Tongod` (Sabah) not in the JAKIM list. Information taken from [JADUAL WAKTU SOLAT BAGI NEGERI SABAH TAHUN 2022](https://mufti.sabah.gov.my/images/laman-utama/zon-waktu-solat/Zon_Waktu_solat_2022/ZON_2.pdf).
 - `Sandakan` (Sabah). From the JAKIM list, it is split into two zones, `Bahagian Sandakan (Timur)` & `Bahagian Sandakan (Barat)`. However, no splitting was made since areas in `Bahagian Sandakan (Timur)` are assumed to be `Kinabatangan` and `Bahagian Sandakan (Barat)` is considered as `Sandakan`, since it also contains `Bandar Sandakan` inside.
+
+## License
+
+This repository and all of its files are licensed under the [CC BY-SA 4.0](./LICENSE).
+
+When reusing or modifying the GeoJSON data or other repository content, provide attribution to this repository and make derivative works available under the Creative Commons Attribution-ShareAlike 4.0 International License.
